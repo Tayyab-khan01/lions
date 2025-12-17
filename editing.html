@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css" />
+
+    <!-- Slick JS -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header style="padding:0px 80px ;" class="main-header">
+        <div class="container-fluid ">
+            <div class="row align-items-center justify-content-between  ">
+                <div class="col-lg-3 p-0">
+                    <div class="logo">
+                        <a href="#"><img src="logo-head.png" alt="" class="img-fluid"></a>
+                    </div>
+                </div>
+                <div class="col-4 col-lg-1 text-end">
+                    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                        ☰
+                    </div>
+                </div>
+
+                <div class="col-lg-5 nav-wrapper mobile-menu p-0" id="mobile-menu">
+
+                    <ul class="list-item d-flex align-items-center justify-content-between ">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About </a></li>
+                        <li class="dropdown">
+                            <a href="#">Service <span>&#9662;</span></a>
+                            <div class="dropdown-menu ">
+                                <div class="row ">
+                                    <div class="dropdown-column col-lg-3  p-0">
+                                        <div class="dropdown-main ">
+                                            <img src="logo-head.png" alt="" class="img-fluid">
+                                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti eius
+                                                repellat
+                                                aspernatur!</p>
+
+                                        </div>
+
+                                    </div>
+                                    <div class="dropdown-column col-lg-3 text-center  mt-2">
+                                        <h4>Column 1</h4>
+                                        <ul>
+                                            <li><a href="editing.html">Service 1A</a></li>
+                                            <li><a href="#">Service 1B</a></li>
+                                            <li><a href="#">Service 1C</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown-column col-lg-3 text-center  mt-2">
+                                        <h4>Column 2</h4>
+                                        <ul>
+                                            <li><a href="ghost.html">Service 2A</a></li>
+                                            <li><a href="#">Service 2B</a></li>
+                                            <li><a href="#">Service 2C</a></li>
+                                        </ul>
+                                        <h4 class="mt-4">Column 2</h4>
+                                        <ul>
+                                            <li><a href="ghost.html">Service 2A</a></li>
+                                            <li><a href="#">Service 2B</a></li>
+                                            <li><a href="#">Service 2C</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown-column col-lg-3 text-center  mt-2">
+                                        <h4>Column 3</h4>
+                                        <ul>
+                                            <li><a href="#">Service 3A</a></li>
+                                            <li><a href="#">Service 3B</a></li>
+                                            <li><a href="#">Service 3C</a></li>
+                                        </ul>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a href="">Contribution</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-6 col-md-12 col-lg-3 col-12 p-0 ">
+                    <a href="#" class="header-button"><i class="fas fa-phone"></i> 1-888-452-1505</a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <script>
+
+
+        function toggleMenu() {
+            let menu = document.getElementById("mobile-menu");
+            let ham = document.getElementById("hamburger");
+
+            menu.classList.toggle("open");
+            ham.classList.toggle("active");
+
+            // Change icon (hamburger <-> cross)
+            if (ham.classList.contains("active")) {
+                ham.innerHTML = "✖";
+            } else {
+                ham.innerHTML = "☰";
+            }
+        }
+
+    </script>
+    <script>
+        const dropdowns = document.querySelectorAll('.dropdown');
+
+        dropdowns.forEach(dropdown => {
+            const toggle = dropdown.querySelector('a');
+            const menu = dropdown.querySelector('.dropdown-menu');
+
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault(); // prevent default link behavior
+                e.stopPropagation(); // stop click from reaching document
+                menu.classList.toggle('active');
+            });
+
+            // Close dropdown if click outside
+            document.addEventListener('click', () => {
+                menu.classList.remove('active');
+            });
+        });
+    </script>
+    <section class="main-banner p-100">
+        <div class="container-fluid py-5 ">
+            <div class="row   justify-content-between g-5">
+                <div class="col-lg-6 col-12 p-0">
+                    <div class="banner-content">
+                        <h1 class="main-head">
+                            <span class="imp">Book editing </span> SERVICE
+                        </h1>
+                        <p class="main-p">Begin your way to achievement with Spark Leaf Publishing. We provide
+                            professional advice and full service of turning your manuscript into a clean,
+                            polished and published book. This is from editing your book to marketing
+                            your book and making sure that it gets to the people that need it around.</p>
+                        <div class="banner-button">
+                            <a href="#" class="main-btn">Book a Consultant <img src="Background2.svg" alt=""
+                                    class="img-fluid"></i>
+                            </a>
+                            <a href="#" class="main-btn prime">Call Us Now <img src="Background.svg" alt=""
+                                    class="img-fluid"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-12">
+                    <div class="right-form">
+                        <div class="form-content">
+                            <h4>Activate Your Coupon To AVAIL 50% DISCOUNT</h4>
+                            <p>It’s a limited time offer so hurry up! Don’t wait!</p>
+                        </div>
+
+                        <div class="form-main">
+                            <h4 class="list-head">What Kind Of Services Are You Looking For?</h4>
+                            <form>
+                                <div class="form-selects">
+                                    <select name="select1" class="select">
+                                        <option>How do you go about getting a manuscript ready?</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                    </select>
+
+                                    <select name="select2" class="select">
+                                        <option>Have you previously published?</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                    </select>
+
+                                    <select name="select3" class="select">
+                                        <option>What type of book do you plan on publishing?</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                        <option>sss</option>
+                                    </select>
+                                </div>
+
+
+                                <div class="checkbox-grid">
+                                    <div class="checkbox-column">
+                                        <label><input type="checkbox" name="published" value="option1"> Self
+                                            Publishing</label>
+                                        <label><input type="checkbox" name="published" value="option2"> Self
+                                            Publishing</label>
+                                        <label><input type="checkbox" name="published" value="option3"> Self
+                                            Publishing</label>
+                                    </div>
+                                    <div class="checkbox-column">
+                                        <label><input type="checkbox" name="published" value="option4"> Self
+                                            Publishing</label>
+                                        <label><input type="checkbox" name="published" value="option5"> Self
+                                            Publishing</label>
+                                        <label><input type="checkbox" name="published" value="option6"> Self
+                                            Publishing</label>
+                                    </div>
+                                </div>
+                                <div class="input">
+                                    <div class="input-fields">
+                                        <input type="text" placeholder="NAME:">
+                                        <input type="text" placeholder="PHONE NUMBER:">
+                                    </div>
+                                    <div class="input-fields">
+                                        <input type="text" placeholder="EMAIL ADDRESS:" class="full-width">
+
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn-submit">Submit</button>
+                            </form>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about p-100">
+        <div class="container">
+            <div class="row  justify-content-between align-items-center">
+                <div class="col-lg-5">
+                    <div class="left-img">
+                        <img src="image 10.png" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 p-0">
+                    <h3 class="pre-head">About us </h3>
+                    <h2 class="secondary-head">Let’s Get Your Book
+                        into <strong style="color: #E15712;">Readers’ Hands!</strong></h2>
+                    <p class="sec-p before">Am I a real writer? Is my story even good enough for others to read?</p>
+                    <p class="sec-p">If that question’s been echoing in your mind, you need to know that it’s just your
+                        impostor
+                        syndrome. It has silenced far too many voices who had something real to say. But it’s time to
+                        change that. At Authors Harbor, we work with new and aspiring book authors every day to create
+                        finished books that add value to libraries. Our experienced book publishing experts guide you
+                        through writing, editing, and publishing with care. As a trusted book publishing company in the
+                        USA, we help you write with your own voice intact and your vision clear. So, this isn’t just
+                        about being a writer anymore. It’s about becoming a published author with credibility!</p>
+                    <div class="banner-button">
+                        <a href="#" class="main-btn about-btn">Book a Consultant<img src="Background2.svg" alt=""
+                                class="img-fluid">
+                        </a>
+                        <a href="#" class="main-btn prime" style="color: #212529; border: 2px solid #003028;">Call Us
+                            Now<img src="Background.svg" alt="" class="img-fluid"></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about p-100 reverse">
+        <div class="container">
+            <div class="row flex-column-reverse flex-lg-row justify-content-between align-items-center">
+                <div class="col-lg-5">
+                    <div class="left-img">
+                        <img src="image 10.png" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 p-0">
+                    <h3 class="pre-head">About us </h3>
+                    <h2 class="secondary-head">Let’s Get Your Book
+                        into <strong style="color: #E15712;">Readers’ Hands!</strong></h2>
+                    <p class="sec-p before">Am I a real writer? Is my story even good enough for others to read?</p>
+                    <p class="sec-p">If that question’s been echoing in your mind, you need to know that it’s just your
+                        impostor
+                        syndrome. It has silenced far too many voices who had something real to say. But it’s time to
+                        change that. At Authors Harbor, we work with new and aspiring book authors every day to create
+                        finished books that add value to libraries. Our experienced book publishing experts guide you
+                        through writing, editing, and publishing with care. As a trusted book publishing company in the
+                        USA, we help you write with your own voice intact and your vision clear. So, this isn’t just
+                        about being a writer anymore. It’s about becoming a published author with credibility!</p>
+                    <div class="banner-button">
+                        <a href="#" class="main-btn about-btn">Book a Consultant<img src="Background2.svg" alt=""
+                                class="img-fluid">
+                        </a>
+                        <a href="#" class="main-btn prime" style="color: #212529; border: 2px solid #003028;">Call Us
+                            Now<img src="Background.svg" alt="" class="img-fluid"></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="story cta">
+        <div class="container-fluid">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-lg-2">
+                    <img src="image (55).png" class="img-fluid one" alt="">
+                </div>
+                <div class="col-lg-8 text-center">
+                    <div class="story-content">
+                        <h2>Step into the World of Literature: Your Story!</h2>
+                        <p></p>
+
+                        <p>Want to bring your book to life? Here’s how you can become an author, that too
+                            <br>effortlessly!
+                        </p>
+                        <div class="banner-button" style="justify-content: center;">
+                            <a href="#" class="main-btn">Book a Consultant<img src="Background2.svg" alt="">
+
+                            </a>
+                            <a href="#" class="main-btn prime" style="color: #ffffff; border: 1px solid #ffffff;">Call
+                                Us
+                                Now <img src="Background.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 p-0">
+                    <img src="image (54).png" class="img-fluid two" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="process p-100" style="padding-left:0px ; padding-right: 0px; overflow: hidden;">
+        <div class="container-fluid">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8 p-0 mb-5">
+                    <h3 class="pre-head">About us </h3>
+                    <h2 class="secondary-head">Let’s Get Your Book
+                        into <strong style="color: #E15712;">Readers’ Hands!</strong></h2>
+                    <p class="sec-p before">These books began as quiet ideas. They trusted us with their story, and we
+                        helped them share it with the world. Wondering how we can help you?</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 p-0 px-2 col-md-6">
+                    <div class="box">
+
+                        <div class="box-content">
+                            <h4>Manuscript <br>Submission</h4>
+                            <p>At Book Publishers Hub, our
+                                writers turn your ideas into
+                                powerful outlines and compelling drafts, offering
+                                premium book publishing
+                                services with professional
+                                storytelling from the ground <br>
+                                up.</p>
+                        </div>
+                        <span class="span">01</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 p-0 px-2 col-md-6 col-12">
+                    <div class="box">
+
+                        <div class="box-content">
+                            <h4>Manuscript <br>Submission</h4>
+                            <p>At Book Publishers Hub, our
+                                writers turn your ideas into
+                                powerful outlines and compelling drafts, offering
+                                premium book publishing
+                                services with professional
+                                storytelling from the ground <br>
+                                up.</p>
+                        </div>
+                        <span class="span">01</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 p-0  px-2 col-md-6 col-12">
+                    <div class="box">
+
+                        <div class="box-content">
+                            <h4>Manuscript <br>Submission</h4>
+                            <p>At Book Publishers Hub, our
+                                writers turn your ideas into
+                                powerful outlines and compelling drafts, offering
+                                premium book publishing
+                                services with professional
+                                storytelling from the ground <br>
+                                up.</p>
+                        </div>
+                        <span class="span">01</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 p-0  px-2 col-md-6 col-12">
+                    <div class="box">
+
+                        <div class="box-content">
+                            <h4>Manuscript <br>Submission</h4>
+                            <p>At Book Publishers Hub, our
+                                writers turn your ideas into
+                                powerful outlines and compelling drafts, offering
+                                premium book publishing
+                                services with professional
+                                storytelling from the ground <br>
+                                up.</p>
+                        </div>
+                        <span class="span">01</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+    <section class="about p-100">
+        <div class="container">
+            <div class="row  justify-content-between align-items-center">
+                <div class="col-lg-5">
+                    <div class="left-img">
+                        <img src="image 10.png" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 p-0">
+                    <h3 class="pre-head">About us </h3>
+                    <h2 class="secondary-head">Let’s Get Your Book
+                        into <strong style="color: #E15712;">Readers’ Hands!</strong></h2>
+                    <p class="sec-p before">Am I a real writer? Is my story even good enough for others to read?</p>
+                    <p class="sec-p">If that question’s been echoing in your mind, you need to know that it’s just your
+                        impostor
+                        syndrome. It has silenced far too many voices who had something real to say. But it’s time to
+                        change that. At Authors Harbor, we work with new and aspiring book authors every day to create
+                        finished books that add value to libraries. Our experienced book publishing experts guide you
+                        through writing, editing, and publishing with care. As a trusted book publishing company in the
+                        USA, we help you write with your own voice intact and your vision clear. So, this isn’t just
+                        about being a writer anymore. It’s about becoming a published author with credibility!</p>
+                    <div class="banner-button">
+                        <a href="#" class="main-btn about-btn">Book a Consultant<img src="Background2.svg" alt=""
+                                class="img-fluid">
+                        </a>
+                        <a href="#" class="main-btn prime" style="color: #212529; border: 2px solid #003028;">Call Us
+                            Now<img src="Background.svg" alt="" class="img-fluid"></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about p-100 reverse">
+        <div class="container">
+            <div class="row  justify-content-between align-items-center">
+                <div class="col-lg-5">
+                    <div class="left-img">
+                        <img src="image 10.png" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 p-0">
+                    <h3 class="pre-head">About us </h3>
+                    <h2 class="secondary-head">Let’s Get Your Book
+                        into <strong style="color: #E15712;">Readers’ Hands!</strong></h2>
+                    <p class="sec-p before">Am I a real writer? Is my story even good enough for others to read?</p>
+                    <p class="sec-p">If that question’s been echoing in your mind, you need to know that it’s just your
+                        impostor
+                        syndrome. It has silenced far too many voices who had something real to say. But it’s time to
+                        change that. At Authors Harbor, we work with new and aspiring book authors every day to create
+                        finished books that add value to libraries. Our experienced book publishing experts guide you
+                        through writing, editing, and publishing with care. As a trusted book publishing company in the
+                        USA, we help you write with your own voice intact and your vision clear. So, this isn’t just
+                        about being a writer anymore. It’s about becoming a published author with credibility!</p>
+                    <div class="banner-button">
+                        <a href="#" class="main-btn about-btn">Book a Consultant<img src="Background2.svg" alt=""
+                                class="img-fluid">
+                        </a>
+                        <a href="#" class="main-btn prime" style="color: #212529; border: 2px solid #003028;">Call Us
+                            Now<img src="Background.svg" alt="" class="img-fluid"></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="story cta">
+        <div class="container-fluid">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-lg-2">
+                    <img src="image (55).png" class="img-fluid one" alt="">
+                </div>
+                <div class="col-lg-8 text-center">
+                    <div class="story-content">
+                        <h2>Step into the World of Literature: Your Story!</h2>
+                        <p></p>
+
+                        <p>Want to bring your book to life? Here’s how you can become an author, that too
+                            <br>effortlessly!
+                        </p>
+                        <div class="banner-button" style="justify-content: center;">
+                            <a href="#" class="main-btn">Book a Consultant<img src="Background2.svg" alt="">
+
+                            </a>
+                            <a href="#" class="main-btn prime" style="color: #ffffff; border: 1px solid #ffffff;">Call
+                                Us
+                                Now <img src="Background.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 p-0">
+                    <img src="image (54).png" class="img-fluid two" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="b-slider p-100 ">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="secondary-head">
+                        book Publishers <span class="important">Portfolio</span>
+                    </h2>
+                    <p>
+                        Our portfolio of publishing shows our knowledge in offering tailored book publishing and
+                        marketing solutions—including self-
+                        publishing—designed to enable writers to fulfill their dreams and interact with their ideal
+                        audience.
+                    </p>
+                </div>
+            </div>
+            <div class="row align-items-center justify-content-center">
+                <div class="col-lg-10">
+                    <div class=" books-slider mt-5">
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+                        </div>
+                        <div>
+                            <img src="b12.png" class="img-fluid">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="shelf"></div>
+
+
+            </div>
+
+
+
+
+
+        </div>
+    </section>
+    <section class="tetsimonial p-100">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="secondary-head text-center">WHAT OUR <strong style="color: #E15712;">CLIENT SAYS</strong>
+                    </h2>
+                    <p>These books began as quiet ideas. They trusted us with their story, and we helped them share it
+                        with the world. Wondering how we can help you?</p>
+                </div>
+                <div class="row testimonial-content justify-content-between">
+                    <div class="col-lg-5">
+                        <div class="t-img">
+                            <img src="Best_Publisher.png" alt="Best Publisher" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <!-- Column 1 - Scrolls Down -->
+                    <div class="col-lg-3">
+                        <div class="client-boxes slider-down">
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>One project manager coordinating everything meant I avoided the freelancer
+                                    coordination nightmare. Professional publishing without learning the entire
+                                    industry.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Lisa C." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Lisa C.</h4>
+                                        <p>Management Consultant &</p>
+                                        <p>Published Authority</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>The team transformed my manuscript into a professionally published book. Their
+                                    attention to detail and seamless process made everything effortless.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Michael J." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Michael J.</h4>
+                                        <p>Author &</p>
+                                        <p>Business Coach</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Working with this team was incredible. They understood my vision and brought it to
+                                    life in ways I never imagined possible.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Jennifer K." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Jennifer K.</h4>
+                                        <p>Fiction Writer &</p>
+                                        <p>Bestselling Author</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Highly recommend! The publishing process was smooth, and my book reached a wider
+                                    audience than I anticipated. Truly professional service.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Robert W." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Robert W.</h4>
+                                        <p>Memoir Writer &</p>
+                                        <p>Speaker</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 - Scrolls Up -->
+
+
+
+                    <div class="col-lg-3">
+                        <div class="client-boxes slider-up">
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>From concept to completion, they guided me through every step. My book is now
+                                    available worldwide, and I couldn't be happier with the results.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Sarah R." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Sarah R.</h4>
+                                        <p>Novelist &</p>
+                                        <p>Creative Writer</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Exceptional service! They handled everything from editing to distribution. My book
+                                    looks professional and reached more readers than I imagined.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="David T." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>David T.</h4>
+                                        <p>Entrepreneur &</p>
+                                        <p>Published Author</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Amazing experience from start to finish. The quality of work exceeded my
+                                    expectations, and the support throughout was outstanding.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Amanda M." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Amanda M.</h4>
+                                        <p>Self-Help Author &</p>
+                                        <p>Motivational Speaker</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="client-box">
+                                <div class="icon">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Best decision I made for my writing career. They turned my dream into reality and
+                                    made the process enjoyable every step of the way.</p>
+                                <div class="client-profile">
+                                    <div class="c-img">
+                                        <img src="testi-user3.png.png" alt="Peter T." class="img-fluid">
+                                    </div>
+                                    <div class="client-name">
+                                        <h4>Peter T.</h4>
+                                        <p>Historical Fiction &</p>
+                                        <p>Published Writer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="faq p-100">
+        <div class="conatiner-fluid">
+            <div class="row align-items-center justify-content-center g-3">
+                <div class="col-lg-8 text-center">
+                    <h2 class="secondary-head">
+                        Frequently Asked <span class="important">Questions</span>
+                    </h2>
+                    <p>
+                        These books began as quiet ideas. They trusted us with their story, and we helped them share it
+                        with
+                        the world. Wondering how we can help you?
+                    </p>
+                </div>
+                <div class="col-lg-10">
+                    <div class="accordion" id="faqAccordion">
+
+                        <!-- Item 1 -->
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item1">
+                                    <span class="acc-icon"></span>
+                                    Why hire a ghostwriter?
+                                </button>
+                            </h2>
+
+                            <div id="item1" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Ghostwriters possess versatile writing skills and can help expand your brand’s
+                                    reach...
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item2">
+                                    <span class="acc-icon"></span>
+                                    What services do you provide?
+                                </button>
+                            </h2>
+
+                            <div id="item2" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Content for item 2...
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item3">
+                                    <span class="acc-icon"></span>
+                                    How long does the process take?
+                                </button>
+                            </h2>
+
+                            <div id="item3" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Content for item 3...
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item4">
+                                    <span class="acc-icon"></span>
+                                    How long does the process take?
+                                </button>
+                            </h2>
+
+                            <div id="item4" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Content for item 3...
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item5">
+                                    <span class="acc-icon"></span>
+                                    How long does the process take?
+                                </button>
+                            </h2>
+
+                            <div id="item5" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Content for item 3...
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item custom-acc">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed custom-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#item6">
+                                    <span class="acc-icon"></span>
+                                    How long does the process take?
+                                </button>
+                            </h2>
+
+                            <div id="item6" class="accordion-collapse collapse">
+                                <div class="accordion-body custom-body">
+                                    Content for item 3...
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer p-100">
+        <div class="conatiner-fluid">
+            <div class="row justify-content-between">
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <div class="footer-logo">
+                            <img src="Frame.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="footer-para">
+                            <p> Authors Harbor offers expert ghostwriting, editing, publishing
+                                support, and author branding to help writers get their books
+                                professionally published with clarity & creative control.</p>
+                            <p class="ft">12808 W AIRPORT BLVD, STE 303F, <br>
+                                SUGAR LAND, TX 77478</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-12">
+                    <div class="footer-items">
+                        <h3>Services</h3>
+                        <ul class="footer-list">
+                            <li>Book Editing</li>
+                            <li>Book Writing</li>
+                            <li>Book Marketing</li>
+                            <li>Book Publishing</li>
+                            <li>Children Book</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-12">
+                    <div class="footer-items">
+                        <h3>Location</h3>
+                        <ul class="footer-list">
+                            <li>Book Editing</li>
+                            <li>Book Writing</li>
+                            <li>Book Marketing</li>
+                            <li>Book Publishing</li>
+                            <li>Children Book</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-12">
+                    <div class="footer-items">
+                        <h3>Comapany</h3>
+                        <ul class="footer-list">
+                            <li>Book Editing</li>
+                            <li>Book Writing</li>
+                            <li>Book Marketing</li>
+                            <li>Book Publishing</li>
+                            <li>Children Book</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row justify-content-between">
+                    <div class="col-lg-12 mt-5">
+                        <div class="social-icons">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $('.slider-down').slick({
+                vertical: true,
+                slidesToShow: 2,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 0,
+                speed: 6000,
+                cssEase: 'linear',
+                arrows: false,
+                dots: false,
+                infinite: true,
+                pauseOnHover: false,
+                pauseOnFocus: false,
+                responsive: [
+                    {
+                        breakpoint: 992, // tablets
+                        settings: { slidesToShow: 2 }
+                    },
+                    {
+                        breakpoint: 768, // small tablets / large phones
+                        settings: { slidesToShow: 1 }
+                    }
+                ]
+            });
+
+            $('.slider-up').slick({
+                vertical: true,
+                slidesToShow: 2,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 0,
+                speed: 6000,
+                cssEase: 'linear',
+                arrows: false,
+                dots: false,
+                infinite: true,
+                pauseOnHover: false,
+                pauseOnFocus: false,
+                responsive: [
+                    {
+                        breakpoint: 992,
+                        settings: { slidesToShow: 2 }
+                    },
+                    {
+                        breakpoint: 768,
+                        settings: { slidesToShow: 1 }
+                    }
+                ]
+            });
+
+        });
+
+    </script>
+    <script>
+        $(document).ready(function () {
+            $('.books-slider').slick({
+                infinite: true,
+                slidesToShow: 5,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 1,      // very small for continuous scroll
+                speed: 3000,
+                cssEase: 'linear',
+                arrows: false,
+                pauseOnHover: true,
+                variableWidth: false,
+                responsive: [
+                    { breakpoint: 1200, settings: { slidesToShow: 4 } },
+                    { breakpoint: 992, settings: { slidesToShow: 3 } },
+                    { breakpoint: 768, settings: { slidesToShow: 2 } },
+                    { breakpoint: 576, settings: { slidesToShow: 1 } }
+                ]
+            });
+        });
+
+    </script>
+</body>
+
+</html>
